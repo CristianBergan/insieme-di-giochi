@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seleziona un gioco</title>
+
+<style>
+body {
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Titolo in alto centrato */
+h1 {
+    margin-top: 40px;
+    font-size: 32px;
+}
+
+/* Rettangolo centrale */
+.container {
+    margin-top: 40px;
+    width: 80%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid white;
+    position: relative;
+    display: flex;
+}
+
+.drawer {
+    width: 100%;
+    background-color: rgba(255,255,255,0.05);
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto; /* SCROLL */
+}
+
+/* Link del drawer */
+.drawer a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 15px;
+    padding: 8px;
+    border: 1px solid white;
+    transition: 0.3s;
+}
+
+.drawer a:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Area contenuto principale */
+.content {
+    flex: 1;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Seleziona un gioco</h1>
+
+<div class="container">
+    <div class="drawer">
+        <!--Questo è un commento da Lorenzo. Se vuoi aggiungere giochi copia questa cosa che è tra le parentesi (<a href="#link">#Nome</a>) e mettila prima di </div> e dopo un <a>...</a> e cambia #link con il link al sito del gioco e cambia #Nome con il nome con cui vuoi che venga visualizzato.-->
+        <a href="https://cristianbergan.github.io/Torretta-sparatutto/">Torretta spara tutto</a>
+        <a href="https://cristianbergan.github.io/sistema-solare-evolutoss/">Sistema solare evolutoss</a>
+        <a href="https://cristianbergan.github.io/sparare-alle-forme/">Sparare alle forme</a>
+        <a href="https://cristianbergan.github.io/scappa-dalla-polizia/">Scapa dalla polizia</a>
+        <a href="https://cristianbergan.github.io/Nasa/">Nasa</a>
+    </div>
+    <div class="content">
+        <!-- Area libera -->
+    </div>
+</div>
+
+</body>
+</html>
